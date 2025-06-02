@@ -8,4 +8,4 @@
 <img src="https://res-4.cloudinary.com/ngxcoder/image/upload/f_auto,q_auto/v1/blog-images/street-fighter-ii-character-select-screen1.jpg" width="300">
 
 **Inspiración para Inventario**  
-<img src="https://lh3.googleusercontent.com/proxy/UmQg9fHwvqfWsklnPcjbuATzNfpQTsrKxh2oS07n0Uju7V8973zhRXk5qQHmvOW-0-5sGlIiUAvUp_454rRPgZXv1GjhKw3hOMCYYCNSmFdzCy5bpIq3tQdt5iWh8cAKsFVp-qGFVdM4A_HkWerp" width="300">
+<img src="https://cdn.wikimg.net/en/zeldawiki/images/f/f0/ALBW_Items.png" width="300">
